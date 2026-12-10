@@ -22,7 +22,7 @@ dengan nama dan identitas bisnis Anda sendiri.
 
 ## Harga
 
-**Rp499.000 sekali bayar** — akses privat + panduan pasang.
+**Rp100.000 sekali bayar** — akses privat + panduan pasang.
 Pembayaran via QRIS/transfer, akses dibuka setelah bukti pembayaran diterima.
 
 Lisensi: pemakaian untuk proyek/bisnis sendiri. Dilarang menjual ulang
